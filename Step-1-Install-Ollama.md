@@ -3,6 +3,8 @@ Download Ollama from here: [Ollama Download](https://ollama.com/download)
 
 Once it's downloaded and installed on Windows, it's ready for use. There is a UI designed for Windows that allows you to start a chat immediately.
 
+Go to [[Step 2 Clone the Git Repo]]
+
 ## To test
 Enter this URL in the browser `http://localhost:11434`, and you should be able to see `Ollama is running`, which means the Ollama is running in the backend.
 
