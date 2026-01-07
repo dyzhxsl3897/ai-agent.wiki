@@ -1,12 +1,27 @@
 ## Story mode
 The main idea is to create prompts to describe the world and characters. The chat begins by feeding the `system_prompt.txt` to start.
 
-To start with a brand new world:
+### To start with a brand new world:
 - Create a new world by copying the existing world: [Demo World](https://github.com/dyzhxsl3897/ai-agent/tree/main/worlds/demo_world)
 - Rename your world folder to your `world_id`
 - In your `world.json`, update your `world_id` and `name`
 - In your `system_prompt.txt`, update your `world_id` and `name`
 - Customize the `world.json` and `system_prompt.txt` following the below rules.
+
+### Usage
+
+#### To start a new session for demo_world
+```
+python storyai.py new demo_world
+```
+#### To chat in the above new session
+```
+python storyai.py chatloop 2025-12-30_235212_demo_world_0001
+```
+#### To quit the chat
+```
+/exit
+```
 
 ### Concepts
 - World
